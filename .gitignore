@@ -1,0 +1,30 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
+
+# IDE / tooling
+.vscode/
+.idea/
+.vs/
+*.user
+*.suo
+
+# Build / temp
+*.tmp
+*.bak
+~$*
+
+# Python / node (in case you add tooling later)
+__pycache__/
+node_modules/
+
+# SQL Server backup / metadata
+*.bak
+*.trn
+*.ldf
+*.mdf
+
+# Generated quest output (only if you ever point EXPORT_PATH inside the repo)
+QuestExports/
+quest_output/
